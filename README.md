@@ -41,3 +41,18 @@ Required Notice: Copyright (c) 2026 G0Invest — MonitorMarket By G0Invest
 
 ## Aviso
 Herramienta de análisis con fines educativos. **No es asesoría financiera.** Operar con derivados implica riesgo de perder tu capital. Los datos provienen de terceros y pueden tener retrasos o errores. Se entrega «tal cual», sin garantías.
+
+## ❤️ Apoya el proyecto
+MonitorMarket es gratis. Tu apoyo es voluntario, pero sería de gran ayuda para mejorar.
+
+**Solana (SOL)**
+```
+6uSWTzKc2jRGtGSEFAD2nVhwTx4pnLxxdwDVyHFbd8Yh
+```
+
+**BNB Smart Chain (BEP-20)**
+```
+0x9565A5C3Cb36A1CCfaEf7AE9283e7881F6079E13
+```
+
+> Comprueba que estas direcciones coinciden carácter por carácter con las de la app (Configuración → Acerca de). Si no coinciden, no envíes nada.
