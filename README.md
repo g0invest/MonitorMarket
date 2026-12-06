@@ -22,8 +22,7 @@ npm start        (solo el servidor: abre http://localhost:7420 en tu navegador)
 
 ## Qué trae
 - **Mercados**: perpetuos de **Binance** y **Bybit**, más de 100 exchanges que puedes activar (OKX, Bitget, KuCoin, Kraken…, con sus instrumentos exactos) y **forex, acciones, índices, ETF y futuros de todo el mundo** (Yahoo Finance, búscalos por nombre o ticker). Datos públicos, sin cuenta.
-- **Mi cuenta (solo lectura)**: conecta tu exchange con una clave de API para ver saldos, posiciones y órdenes. La app **no puede operar, cancelar ni retirar**; la clave se guarda cifrada con el sistema (Windows) en tu PC.
-- **Smart Money Concepts de G0Invest**: estructura mayor e interna (BOS / CHoCH), order blocks, FVG, máximos y mínimos iguales, barridas de liquidez (incluido el máximo/mínimo del día anterior) y rango premium/descuento.
+- **Mi cuenta (OPCIONAL Y SOLO LECTURA)**: conecta tu Exchange con una clave de API para ver saldos, posiciones y órdenes. La app **no puede operar, cancelar ni retirar**; la clave se guarda cifrada con el sistema (Windows) en tu PC.
 - Indicadores estándar (EMA, RSI, MACD, Bandas de Bollinger, VWAP…) y **tus propios scripts de Pine**.
 - Dibujos: tendencia, rayos, canales, Fibonacci, rangos, **posiciones larga y corta** con riesgo/beneficio, plantillas y predeterminados por herramienta.
 - **Alertas** de precio, de dibujo y de indicador (Windows, Telegram o webhook).
